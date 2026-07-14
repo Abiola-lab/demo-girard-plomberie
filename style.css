@@ -105,7 +105,7 @@ a { color: inherit; }
 .header-actions { display: flex; align-items: center; gap: var(--space-4); }
 .nav-toggle {
   display: none; flex-direction: column; justify-content: center; gap: 5px;
-  width: 40px; height: 40px; border-radius: var(--radius-s); border: 1px solid var(--color-border);
+  width: 48px; height: 48px; border-radius: var(--radius-s); border: 1px solid var(--color-border);
   background: transparent; cursor: pointer;
 }
 .nav-toggle span { display: block; height: 2px; background: var(--color-ink); border-radius: 2px; margin-inline: 8px; }
